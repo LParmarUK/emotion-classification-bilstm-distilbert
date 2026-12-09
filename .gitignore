@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Notebook outputs when run outside Colab
+cps6003_outputs/
+glove/
+*.pt
